@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Store - Carrito</title>
+
+    <link rel="stylesheet" href="../../../style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Food Store</h1>
+
+        <nav>
+            <a href="../home/home.html">Catálogo</a>
+
+            <a href="./cart.html">
+                Carrito
+            </a>
+        </nav>
+    </header>
+
+    <!-- Contenido principal -->
+    <main class="cart-page">
+
+        <!-- Productos del carrito -->
+        <section class="cart-products-section">
+
+            <h2>Mi carrito</h2>
+
+            <div id="cartContainer"></div>
+
+        </section>
+
+        <!-- Resumen -->
+        <aside class="cart-summary">
+
+            <h3>Resumen</h3>
+
+            <p>Subtotal</p>
+
+            <h2 id="cartTotal"></h2>
+
+            <button disabled>
+                Finalizar compra
+            </button>
+
+            <small>
+                El checkout no está disponible en esta versión.
+            </small>
+
+        </aside>
+
+    </main>
+
+    <script type="module" src="./cart.ts"></script>
+
+</body>
+
+</html>
